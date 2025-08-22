@@ -63,5 +63,3 @@ This project implemented a **2D lid-driven cavity simulation** using **Python** 
 * The results were visualized using **streamline plots** and **velocity profiles** along the cavity centerlines, revealing the classic vortex structures driven by the moving lid.
 
 ---
-
-Let me know if you'd like this exported into a `.txt` or `.md` file!
